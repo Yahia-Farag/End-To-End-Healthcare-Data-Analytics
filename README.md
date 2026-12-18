@@ -4,7 +4,7 @@ A professional, end-to-end data cleaning, auditing, and business intelligence pr
 
 ## 🔗 Live Interactive Dashboard
 
-[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiM2RkMjlmMmUtMjg4OS00YmY5LWFlYmUtYzJjZDJlOTA2NDY5IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2RkMjlmMmUtMjg4OS00YmY5LWFlYmUtYzJjZDJlOTA2NDY5IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
@@ -12,10 +12,10 @@ A professional, end-to-end data cleaning, auditing, and business intelligence pr
 
 This repository contains all necessary resources to run, review, and interact with the project:
 
-- 📊 **Interactive Power BI Report:** [`HealthCare.pbix`](./HealthCare.pbix) *(Download & open in Power BI Desktop for full interactivity)*
-- 📜 **SQL Cleaning Script:** [`Health Care.sql`](./Health%20Care.sql) *(T-SQL script for data auditing, missing value replacements, and type conversions)*
-- 📂 **Dataset:** [`Healthcare_Messy_Data.csv`](./Healthcare_Messy_Data.csv) *(Raw, uncleaned healthcare dataset)*
-- 🖼️ **Executive Dashboard:** High-resolution preview screenshot included below.
+- 📊 **Interactive Power BI Report:** [`HealthCare.pbix`](Documentation/HealthCare.pbix) *(Download & open in Power BI Desktop for full interactivity)*
+- 📜 **SQL Cleaning Script:** [`Health Care.sql`](SQL/Health%20Care.sql) *(T-SQL script for data auditing, missing value replacements, and type conversions)*
+- 📂 **Dataset:** [`Healthcare_Messy_Data.csv`](Documentation/Healthcare_Messy_Data.csv) *(Raw, uncleaned healthcare dataset)*
+- 🖼️ **Executive Dashboard:** High-resolution preview screenshot included in `Dashboard/` and displayed below.
 
 ---
 
@@ -53,19 +53,19 @@ Real-world data is rarely clean. This project focuses on identifying anomalies, 
 Below is a high-resolution snapshot of the interactive **Power BI** executive dashboard built on top of the cleaned healthcare dataset:
 
 ### 🏥 Healthcare Analytics Overview
-![Healthcare Analytics Dashboard](./HealthCare%20Analytics%20Dashboard.png)
+![Healthcare Analytics Dashboard](Dashboard/HealthCare%20Analytics%20Dashboard.png)
 
 ---
 
 ## 🛠️ Technologies Used
-- **SQL Server (T-SQL):** Data exploration, manipulation, constraints alteration, and schema cleaning via `Health Care.sql`.
-- **Power BI Desktop:** Dynamic dashboarding, KPI tracking, and analytical visualization via `HealthCare.pbix`.
+- **SQL Server (T-SQL):** Data exploration, manipulation, constraints alteration, and schema cleaning via `SQL/Health Care.sql`.
+- **Power BI Desktop:** Dynamic dashboarding, KPI tracking, and analytical visualization via `Documentation/HealthCare.pbix`.
 - **Git & GitHub:** Version control, structured repository organization, and professional portfolio documentation.
 
 ---
 
 ## 🚀 How to Run & Use
 1. **Clone or Download:** Clone this repository to your local machine.
-2. **Database Setup:** Import the [`Healthcare_Messy_Data.csv`](./Healthcare_Messy_Data.csv) dataset into your SQL Server database.
-3. **Execute Cleaning Pipeline:** Run the [`Health Care.sql`](./Health%20Care.sql) script sequentially to execute the full data auditing and cleaning pipeline.
-4. **Interactive Dashboard:** Download and open the [`HealthCare.pbix`](./HealthCare.pbix) file in **Power BI Desktop** to explore the visualizations and interact with the cleaned data directly.
+2. **Database Setup:** Import the [`Healthcare_Messy_Data.csv`](Documentation/Healthcare_Messy_Data.csv) dataset into your SQL Server database.
+3. **Execute Cleaning Pipeline:** Run the [`Health Care.sql`](SQL/Health%20Care.sql) script sequentially to execute the full data auditing and cleaning pipeline.
+4. **Interactive Dashboard:** Download and open the [`HealthCare.pbix`](Documentation/HealthCare.pbix) file in **Power BI Desktop** to explore the visualizations and interact with the cleaned data directly.
